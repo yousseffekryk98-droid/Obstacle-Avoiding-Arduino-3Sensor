@@ -227,6 +227,7 @@ MIT License - See [LICENSE](LICENSE) for details
 👉 **Having issues?** → [TROUBLESHOOTING.md](TROUBLESHOOTING.md)  
 👉 **Want deep dive?** → [GITHUB_README.md](GITHUB_README.md)  
 👉 **Need file help?** → [FILE_INDEX.md](FILE_INDEX.md)
+<img width="960" height="1280" alt="WhatsApp Image 2026-04-29 at 2 09 28 AM" src="https://github.com/user-attachments/assets/9e8f3f8f-3512-4f0a-9994-50c03ecdb30c" />
 
 ---
 
